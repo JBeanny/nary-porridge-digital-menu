@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Kantumruy_Pro } from "next/font/google";
-import { fullName } from "@/data/shop";
+import { fullName, shop } from "@/data/shop";
 import "./globals.css";
 
 // One family that covers both Khmer and Latin.
@@ -9,9 +9,16 @@ const kantumruy = Kantumruy_Pro({
   subsets: ["khmer", "latin"],
 });
 
+const title = `Nary Porridge: Porridge in Phnom Penh near Sorya Mall | ${shop.name}`;
+const description = `Good food in Phnom Penh, 24 hours a day. Cambodian rice porridge with braised pork, dried fish and salted eggs, behind Sorya Mall. ${fullName}`;
+
 export const metadata: Metadata = {
-  title: `${fullName} | Nary Porridge`,
-  description: "ម៉ឺនុយ / Menu. Nary Porridge, behind Soriya Market. Open 24 hours.",
+  metadataBase: new URL(shop.url),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", url: "/", siteName: "Nary Porridge", title, description, locale: "km_KH", alternateLocale: "en_US" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export const viewport: Viewport = { themeColor: "#1f6446" };

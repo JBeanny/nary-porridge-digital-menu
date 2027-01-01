@@ -17,7 +17,7 @@ export function ItemCard({ item, eager }: { item: MenuItem; eager?: boolean }) {
   return (
     <article className="h-full overflow-hidden rounded-lg bg-white shadow-md">
       <div className="relative aspect-square">
-        <Image src={item.image} alt="" fill sizes="(min-width: 1024px) 488px, 50vw" loading={eager ? "eager" : "lazy"} className="object-cover" />
+        <Image src={item.image} alt={`${item.name.km} / ${item.name.en}`} fill sizes="(min-width: 1024px) 488px, 50vw" loading={eager ? "eager" : "lazy"} className="object-cover" />
         <span className="absolute top-0 left-0 rounded-br-lg bg-primary px-2.5 py-1 text-sm font-bold text-white tabular-nums sm:px-4 sm:py-1.5 sm:text-lg">
           {item.id}
         </span>

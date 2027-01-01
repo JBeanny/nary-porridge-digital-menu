@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { fullName, shop } from "@/data/shop";
+import { shop } from "@/data/shop";
 
 export function Banner() {
   return (
@@ -14,7 +14,7 @@ export function Banner() {
           </p>
         </div>
         <div className="relative aspect-square h-full shrink-0">
-          <Image src={shop.photo} alt={fullName} fill loading="eager" sizes="(min-width: 1024px) 558px, 54vw" className="object-cover" />
+          <Image src={shop.photo} alt="Nary Porridge shop front behind Sorya Mall, Phnom Penh" fill loading="eager" sizes="(min-width: 1024px) 558px, 54vw" className="object-cover" />
         </div>
       </div>
     </div>

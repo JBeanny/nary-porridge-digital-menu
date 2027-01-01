@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Category } from "@/data/menu";
 import { fullName } from "@/data/shop";
+import { About } from "./about";
 import { Banner } from "./banner";
 import { Bilingual } from "./bilingual";
 import { ContactDialog } from "./contact-dialog";
@@ -201,6 +202,7 @@ export function MenuView({ menu }: { menu: Category[] }) {
         )}
       </main>
 
+      {!q && <About />}
       <Provider />
 
       {contactOpen && <ContactDialog onClose={() => setContactOpen(false)} />}
