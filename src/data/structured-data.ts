@@ -8,7 +8,7 @@ export const structuredData = {
   "@id": `${shop.url}/#restaurant`,
   name: "Nary Porridge",
   alternateName: [shop.name, fullName],
-  description: shop.about.text.en,
+  description: shop.description,
   url: shop.url,
   image: `${shop.url}${shop.photo}`,
   telephone: internationalPhone(shop.contact.phones[0]),
